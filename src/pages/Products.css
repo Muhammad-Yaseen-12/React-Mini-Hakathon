@@ -1,0 +1,36 @@
+.productsCard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+.product {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction:row;
+    border: 1px solid black;
+    width: 300px;
+    padding: 10px;
+    
+}
+
+.product img {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    padding: 10px;
+object-fit: contain;
+}
+
+.product p {
+    object-fit: contain;
+    /* width: 300px; */
+    /* object-fit: cover; */
+    /* margin: 0 auto; */
+}
+.product button{
+    width: 100px;
+    height: 40px;
+}
